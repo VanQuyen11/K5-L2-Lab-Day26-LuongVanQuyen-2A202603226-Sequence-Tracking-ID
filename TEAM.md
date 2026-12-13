@@ -12,10 +12,10 @@ Số thứ tự (`STT`) trong bảng này khớp với tên tệp cá nhân `1.j
 
 | STT | Họ tên | MSSV | Email | Khúc (frame) | Vai trò |
 | --: | ------ | ---- | ----- | ------------ | ------- |
-|   1 | Lương Văn Quyến | 2A202603226 | CVAT: `lbx_annotator1` | 0–4 | Trưởng nhóm |
-|   2 | Phạm Việt Hoàng | 2A202603254 | CVAT: `lbx_annotator2` | 4–9 | Giữ guideline |
-|   3 | Nguyễn Thảo Linh | 2A202603253 | CVAT: `lbx_annotator3` | 9–15 | Giữ sổ ID |
-|   4 | Phạm Anh Tuấn | 2A202603232 | `tuankkffdnc@gmail.com` | 15–24 | QC (kiêm viết báo cáo & kiểm hướng/kích thước) |
+|   1 | Lương Văn Quyến | 2A202603226 | 26ai.quyenlv@vinuni.edu.vn | 0–4 | Trưởng nhóm |
+|   2 | Phạm Việt Hoàng | 2A202603254 | 26ai.hoangpv2@vinuni.edu.vn | 4–9 | Giữ guideline |
+|   3 | Nguyễn Thảo Linh | 2A202603253 | 26ai.linhnt5@vinuni.edu.vn | 9–15 | Giữ sổ ID |
+|   4 | Phạm Anh Tuấn | 2A202603232 | 26ai.tuanpa@vinuni.edu.vn | 15–24 | QC (kiêm viết báo cáo & kiểm hướng/kích thước) |
 
 *(Phân công kiểm chéo theo vòng: Quyến kiểm khúc Hoàng `4–9`; Hoàng kiểm khúc Linh `9–15`; Linh kiểm khúc Tuấn `15–24`; Tuấn kiểm khúc Quyến `0–4`. Trên CVAT chia 4 job không lặp frame `0–4`, `5–9`, `10–15`, `16–24`; khi xuất ra `nop_bai/` xuất đủ 1 frame gối theo bảng trên.)*
 

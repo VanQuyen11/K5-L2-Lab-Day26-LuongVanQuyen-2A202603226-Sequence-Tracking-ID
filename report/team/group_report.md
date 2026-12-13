@@ -44,4 +44,4 @@ Backup không kèm pose và hiệu chuẩn camera chuẩn. Khoảng cách 40 m h
 
 ## Hồ sơ và lịch sử nộp
 
-Các tệp Phase 1/2 và goc/ hiện đã có trong nop_bai; sổ gid, quyết định và biên bản nằm ở thư mục gốc. Chưa tìm thấy commit Phase 1 trong lịch sử được kiểm tra. Commit mới không thay thế bằng chứng đã nộp đúng mốc trước đây. Từng thành viên cần xác nhận báo cáo và tự nộp link bằng tài khoản LMS theo quy định.
+Các tệp Phase 1/2 và goc/ hiện đã có trong nop_bai; sổ gid, quyết định và biên bản nằm ở thư mục gốc. Chưa tìm thấy commit Phase 1 trong lịch sử được kiểm tra. Commit mới không thay thế bằng chứng đã nộp đúng mốc trước đây. 
